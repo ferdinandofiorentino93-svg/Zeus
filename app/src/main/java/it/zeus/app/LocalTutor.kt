@@ -48,7 +48,7 @@ class LocalTutor {
         val chat = conversation ?: error("Prima carica un modello locale.")
         val answer = StringBuilder()
         chat.sendMessageAsync(prompt).collect { message ->
-            val part = message.text
+            val part = message.toString()
             if (part.isNotBlank()) {
                 answer.append(part)
                 onChunk(part)
