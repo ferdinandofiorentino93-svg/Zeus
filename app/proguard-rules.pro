@@ -1,0 +1,2 @@
+-keep class com.google.ai.edge.litertlm.** { *; }
+-keepclasseswithmembers class * { native <methods>; }
