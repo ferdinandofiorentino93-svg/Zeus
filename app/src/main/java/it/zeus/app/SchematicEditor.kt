@@ -26,7 +26,6 @@ import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
-import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.nativeCanvas
@@ -35,6 +34,7 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardCapitalization
+import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import androidx.core.content.ContextCompat
 import kotlinx.coroutines.launch
@@ -404,7 +404,7 @@ fun SchematicEditorScreen(
     }
 }
 
-private fun closestComponent(components: List<SchematicComponent>, point: Offset, size: Size): SchematicComponent? {
+private fun closestComponent(components: List<SchematicComponent>, point: Offset, size: IntSize): SchematicComponent? {
     return components.minByOrNull { component ->
         hypot(component.x * size.width - point.x, component.y * size.height - point.y)
     }?.takeIf {
