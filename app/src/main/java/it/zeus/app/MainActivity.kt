@@ -29,12 +29,12 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import java.io.File
 
-private val ZeusBackground = Color(0xFF0B1220)
-private val ZeusSurface = Color(0xFF121D2E)
-private val ZeusSurfaceAlt = Color(0xFF1A2940)
-private val ZeusAccent = Color(0xFFFFB547)
-private val ZeusBlue = Color(0xFF49B6D7)
-private val ZeusMuted = Color(0xFF99A9BF)
+internal val ZeusBackground = Color(0xFF0B1220)
+internal val ZeusSurface = Color(0xFF121D2E)
+internal val ZeusSurfaceAlt = Color(0xFF1A2940)
+internal val ZeusAccent = Color(0xFFFFB547)
+internal val ZeusBlue = Color(0xFF49B6D7)
+internal val ZeusMuted = Color(0xFF99A9BF)
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
